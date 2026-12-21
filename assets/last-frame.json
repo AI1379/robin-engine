@@ -1,0 +1,62 @@
+{
+  "title": "最后一格",
+  "start": "platform",
+  "nodes": [
+    {
+      "id": "platform",
+      "speaker": "夏澄",
+      "text": "还记得吗？去年夏天，你说等我拍完这卷胶片，就陪我去冲洗。",
+      "then": { "goto": "camera" }
+    },
+    {
+      "id": "camera",
+      "text": "她把相机递给我。计数窗里的数字，和一年前分别时一样。",
+      "then": { "goto": "last" }
+    },
+    {
+      "id": "last",
+      "speaker": "夏澄",
+      "text": "第三十六张，一直给你留着呢。想好要拍什么了吗？",
+      "then": {
+        "choices": [
+          { "label": "请她站到晚霞里", "to": "portrait" },
+          { "label": "把相机架在长椅上，按下十秒定时", "to": "timer" }
+        ]
+      }
+    },
+    {
+      "id": "portrait",
+      "speaker": "我",
+      "text": "稍微往左一点。对，就这样。别动——",
+      "then": { "goto": "laugh" }
+    },
+    {
+      "id": "laugh",
+      "text": "海风把她的头发吹得乱七八糟。快门响起的那一刻，她笑得眯起了眼。",
+      "then": { "goto": "print" }
+    },
+    {
+      "id": "print",
+      "speaker": "夏澄",
+      "text": "这张要洗两份。还有，冲洗店就在下一站。今天可不许再坐过头了。",
+      "then": "end"
+    },
+    {
+      "id": "timer",
+      "speaker": "夏澄",
+      "text": "喂，你还要跑回来呢！只剩三秒了！",
+      "then": { "goto": "together" }
+    },
+    {
+      "id": "together",
+      "text": "我刚跑进取景框，她就一把拉住了我的手。身后的列车拖着长长的汽笛声进了站。",
+      "then": { "goto": "album" }
+    },
+    {
+      "id": "album",
+      "speaker": "夏澄",
+      "text": "你知道吗？前面三十五张都是你。这下，总算有一张是我们了。",
+      "then": "end"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[package]
+name = "robin-player"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+robin-core = { path = "../robin-core" }
+ab_glyph = "0.2"
+anyhow = "1"
+bytemuck = { version = "1", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+pollster = "0.4"
+unicode-segmentation = "1"
+wgpu = { version = "27", default-features = false, features = ["std", "dx12", "vulkan", "metal", "wgsl"] }
+winit = "0.30"
+
+[lints]
+workspace = true
